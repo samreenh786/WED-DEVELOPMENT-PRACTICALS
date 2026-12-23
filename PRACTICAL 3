@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My College Webpage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Rungta International Skills University</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Courses</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section>
+        <h2>About Our College</h2>
+        <p>
+            Welcome to our college website.
+            Our college provides quality education
+            and helps students develop their skills.
+        </p>
+    </section>
+
+    <h2 class="heading">Our Courses</h2>
+
+    <div class="courses">
+        <div class="box">
+            <h3>B.Tech CSE</h3>
+            <p>Computer Science and Engineering</p>
+        </div>
+
+        <div class="box">
+            <h3>BCA</h3>
+            <p>Bachelor of Computer Applications</p>
+        </div>
+
+        <div class="box">
+            <h3>MCA</h3>
+            <p>Master of Computer Applications</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Rungta International Skills University</p>
+    </footer>
+
+</body>
+</html>
